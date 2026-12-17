@@ -3,69 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kontakta Hotell Jabbari och läs mer om hur du kan fråga om en bokning.">
+  <meta name="description" content="Kontakta Hotell Jabbari i Ramsar, Iran, och skicka en bokningsförfrågan.">
   <title>Rum &amp; kontakt – Hotell Jabbari</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
   <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Hotell Jabbari, startsida">HOTELL JABBARI</a>
+
+      <a class="brand" href="index.html">HOTELL JABBARI</a>
+
       <nav class="main-nav" aria-label="Huvudmeny">
         <a href="index.html">Hem</a>
         <a href="index.html#om-oss">Om oss</a>
         <a href="kontakta.html" aria-current="page">Rum &amp; kontakt</a>
         <a class="nav-cta" href="#bokning">Boka</a>
       </nav>
+
     </div>
   </header>
 
   <main id="main">
+
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Vi hjälper dig gärna</p>
         <h1>Rum &amp; kontakt</h1>
-        <p>Planerar du en vistelse? Läs mer och ta nästa steg mot din bokning.</p>
+        <p>Välkommen till Hotell Jabbari i vackra Ramsar vid Kaspiska havet.</p>
       </div>
     </section>
 
     <section class="section container contact-layout" id="bokning">
+
       <div>
         <p class="eyebrow">Bokningsförfrågan</p>
-        <h2>Berätta vad du söker</h2>
-        <p class="body-copy">Kontakta hotellet för information om tillgängliga rum, priser och önskade datum. Fyll i formuläret som underlag för din förfrågan.</p>
+        <h2>Välkommen att boka hos oss</h2>
+
+        <p class="body-copy">
+          Drömmer du om en avkopplande vistelse vid Kaspiska havet?
+          Kontakta oss gärna om du vill veta mer om våra rum,
+          priser och bokningsmöjligheter.
+          Vi ser fram emot att välkomna dig!
+        </p>
+
         <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-message').hidden = false;">
+
           <label for="namn">Namn</label>
           <input id="namn" name="namn" type="text" autocomplete="name" required>
+
           <label for="epost">E-post</label>
           <input id="epost" name="epost" type="email" autocomplete="email" required>
+
           <label for="datum">Önskat ankomstdatum</label>
           <input id="datum" name="datum" type="date">
+
           <label for="meddelande">Meddelande</label>
-          <textarea id="meddelande" name="meddelande" rows="4" placeholder="Skriv gärna hur många gäster ni är och vad ni undrar över."></textarea>
+          <textarea id="meddelande" name="meddelande" rows="4" placeholder="Skriv ditt meddelande här..."></textarea>
+
           <button class="button" type="submit">Skicka förfrågan</button>
-          <p id="form-message" class="form-message" role="status" hidden>Formuläret är en skolprototyp och skickar inte uppgifterna. Lägg till en formulärtjänst eller hotellets riktiga e-postadress innan webbplatsen används på riktigt.</p>
+
+          <p id="form-message" class="form-message" role="status" hidden>
+            Tack för din förfrågan! Detta formulär är en skolprototyp
+            och skickar ännu inte några meddelanden.
+          </p>
+
         </form>
       </div>
+
       <aside class="contact-card">
+
         <h2>Hitta till oss</h2>
-        <p>Här visas en karta över Stockholm som exempel. Byt sökningen till hotellets riktiga adress innan publicering om hotellet ligger någon annanstans.</p>
+
+        <p>
+          Hotell Jabbari ligger i Ramsar i norra Iran,
+          vid det vackra Kaspiska havet.
+          Här kan du njuta av havet, naturen och de gröna bergen.
+        </p>
+
         <div class="map-frame">
-          <iframe title="Google Maps-karta över Stockholm" src="https://www.google.com/maps?q=Stockholm%2C%20Sweden&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe
+            title="Google Maps-karta över Ramsar i Iran"
+            src="https://www.google.com/maps?q=Ramsar%2C%20Iran&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
         </div>
-        <p class="map-link"><a href="https://www.google.com/maps/search/?api=1&query=Stockholm%2C%20Sweden" target="_blank" rel="noopener noreferrer">Öppna kartan i Google Maps</a></p>
+
+        <p class="map-link">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Ramsar%2C%20Iran"
+             target="_blank"
+             rel="noopener noreferrer">
+            Öppna kartan i Google Maps
+          </a>
+        </p>
+
       </aside>
+
     </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
+
       <a class="brand brand-light" href="index.html">HOTELL JABBARI</a>
-      <p>En välkomnande plats för din nästa vistelse.</p>
+
+      <p>En välkomnande plats vid Kaspiska havet.</p>
+
       <a href="index.html">Till startsidan</a>
+
       <small>© 2026 Hotell Jabbari</small>
+
     </div>
   </footer>
+
 </body>
 </html>
